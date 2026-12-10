@@ -221,8 +221,8 @@ export default function Home() {
 
                 <div className="mb-6">
                   <p className="font-bold mb-2">UNIQUEMENT SUR RENDEZ-VOUS</p>
-                  <p>Chemin de Casselevres</p>
-                  <p>31790 saint-Jory, France</p>
+                  <p>58 rue de Monceau</p>
+                  <p>75008 Paris, France</p>
                 </div>
 
                 <div className="flex items-center">
