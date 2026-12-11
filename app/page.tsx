@@ -111,7 +111,7 @@ export default function Home() {
 
             <p className="text-center text-gray-600 mt-8 max-w-2xl mx-auto">
               Votre partenaire pour l’export de véhicules neufs et d’occasion
-              vers l’Algérie et toute l’Afrique.
+              vers l’Algérie.
             </p>
           </div>
         </section>
@@ -124,9 +124,9 @@ export default function Home() {
             </h2>
             <p className="text-center text-gray-600 mb-10 max-w-3xl mx-auto">
               Nous sommes une concession spécialisée dans l’export de véhicules
-              neufs, toutes marques confondues, à destination de l’Afrique,
-              notamment l’Algérie. Notre engagement : vous offrir les meilleurs
-              tarifs avec une livraison soignée et de qualité..
+              neufs, toutes marques confondues, à destination de l’Algérie.
+              Notre engagement : vous offrir les meilleurs
+              tarifs avec une livraison soignée et de qualité.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">

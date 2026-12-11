@@ -11,19 +11,19 @@ const heroImages = [
     alt: "Car Export 1",
     title: "LEXIA AUTO EXPORT",
     subtitle:
-      "Suivi personnalisé et envoi sécurisé vers l’Algérie et l’Afrique",
+      "Suivi personnalisé et envoi sécurisé vers l’Algérie",
   },
   {
     src: "/pexels-bylukemiller-29566901.jpg",
     alt: "Car Export 2",
     title: "LEXIA AUTO EXPORT",
-    subtitle: "Export de véhicules neufs et d’occasion vers toute l’Afrique.",
+    subtitle: "Export de véhicules neufs et d’occasion vers l’Algérie.",
   },
   {
     src: "/elegante-femme-noire-dans-salon-automobile_1157-21401.avif",
     alt: "Car Export 3",
     title: "LEXIA AUTO EXPORT",
-    subtitle: "Spécialiste de l’export auto vers l’Afrique neufs et occasions.",
+    subtitle: "Spécialiste de l’export auto vers l’Algérie, neufs et occasions.",
   },
 ];
 
